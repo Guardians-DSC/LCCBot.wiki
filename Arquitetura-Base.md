@@ -1,1 +1,1 @@
-![Diagrama da Arquitetura Base](https://i.imgur.com/CjNvo9Z.png)
+![Diagrama da Arquitetura Base](https://imgur.com/vB8MBFY)
