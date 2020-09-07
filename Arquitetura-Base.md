@@ -1,1 +1,1 @@
-Welcome to the LCCBot wiki!
+![Diagrama da Arquitetura Base](https://i.imgur.com/CjNvo9Z.png)
