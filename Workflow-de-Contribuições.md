@@ -4,7 +4,7 @@ Utilizaremos o Git Flow para estruturar o desenvolvimento.
 
 ![Git Flow](https://miro.medium.com/max/700/1*tmVNUoA7AM43x0IuuxDOMg.jpeg)
 
-- O código da branch `master` será o código utilizado no deploy do Bot. Está atualmente sendo executado em uma Raspberry Pi, e segue o procedimento de deploy para subir a aplicação.
+- O código da branch `master` será o código utilizado no deploy do Bot e segue o procedimento de deploy para subir a aplicação.
 
 - O código na branch `develop` será sempre o código base a ser utilizado para implementação de novas features.
 - Para cada nova feature deve ser criada uma nova branch a partir da `develop` para servir o novo código até o fim da implementação.
